@@ -730,10 +730,24 @@
       return Number.isFinite(number) ? number : 0;
     }
 
+    function dashboardCommunity(name) {
+        const community = String(name || "").trim();
+        const key = normalizeName(community);
+
+        if (
+        key === "east garfield park" ||
+        key === "west garfield park"
+        ) {
+            return "Garfield Park";
+        }
+
+        return community;
+    }
+
     function normalizeRecord(record) {
       return {
         date: String(record.date || "").slice(0, 10),
-        community: String(record.community || "").trim(),
+        community: dashboardCommunity(record.community),
         activity: String(record.activity || "Unknown").trim() || "Unknown",
         doorsKnocked: safeNumber(record.doorsKnocked),
         peopleSpokenTo: safeNumber(record.peopleSpokenTo),

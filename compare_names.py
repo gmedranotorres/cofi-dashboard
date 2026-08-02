@@ -11,16 +11,22 @@ geojson_names = sorted({
     if feature["properties"].get("pri_neigh")
 })
 
-# 2. Put your Google Sheets community names here
+# 2. Put Google Sheets community names here
 sheet_names = sorted({
-    "North Lawndale",
-    "Douglass Park",
-    "Humboldt Park",
-    "Little Village",
     "Auburn Gresham",
+    "Austin",
+    "Back of The Yards",
+    "Douglass Park",
+    "East Garfield Park",
     "Gage Park",
     "Greater Grand Crossing",
-    "East Garfield Park",
+    "Humboldt Park",
+    "Little Village",
+    "North Lawndale",
+    "Pilsen",
+    "West Englewood",
+    "West Garfield Park",
+    "West Pullman",
 })
 
 # 3. Compare
