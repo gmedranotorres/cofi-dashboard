@@ -18,7 +18,7 @@ function doGet() {
     if (data.length <= 1) {
       return jsonResponse({
         records: [],
-        generatedAt: new Date().toISOString()
+        updatedAt: new Date().toISOString()
       });
     }
 
@@ -77,7 +77,7 @@ function doGet() {
 
     return jsonResponse({
       records: records,
-      generatedAt: new Date().toISOString()
+      updatedAt: new Date().toISOString()
     });
   } catch (error) {
     return jsonResponse({

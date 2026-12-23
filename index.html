@@ -1236,16 +1236,16 @@
         drawNeighborhoods(neighborhoods);
         applyFilters();
 
-        const generatedAt = dataPayload.generatedAt
-          ? new Date(dataPayload.generatedAt)
+        const updatedAt = dataPayload.updatedAt
+          ? new Date(dataPayload.updatedAt)
           : null;
 
-        if (generatedAt && !Number.isNaN(generatedAt.getTime())) {
+        if (updatedAt && !Number.isNaN(updatedAt.getTime())) {
           elements.lastUpdated.textContent =
             `Updated ${new Intl.DateTimeFormat("en-US", {
               dateStyle: "medium",
               timeStyle: "short"
-            }).format(generatedAt)}`;
+            }).format(updatedAt)}`;
         }
 
         setStatus("Data connected", "ready");
